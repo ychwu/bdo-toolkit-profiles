@@ -1,0 +1,210 @@
+{
+  "manifest": {
+    "minimum_toolkit_version": "1.1.1",
+    "patch_label": "2026-11-26",
+    "profile_schema_version": 1,
+    "profile_sha256": "30964e909fdcd6853cec33c9d4a5ca8fae28d0f9f20471351d48c8b014270ec2",
+    "region": "na-eu",
+    "revision": "na-eu-2026-11-26-r1",
+    "verification": [
+      "character-load-hydration",
+      "item-receipts",
+      "loot-preview",
+      "manual-storage",
+      "worker-storage"
+    ],
+    "verified_at": "2026-11-26T13:34:17Z"
+  },
+  "profile": {
+    "agris": {
+      "encoding": "uint32_le",
+      "flag": 0,
+      "maximum_offset": 27,
+      "message_length": 43,
+      "observed_date": "2026-11-26",
+      "opcode": "0x1694",
+      "remaining_offset": 19
+    },
+    "calibration_item_id": 7003,
+    "characters": {
+      "schema_version": 1,
+      "tables": {
+        "active": {
+          "count_offset": null,
+          "fields": {
+            "item": 0,
+            "quantity": 4
+          },
+          "fixed_count": 46,
+          "header": 14,
+          "opcode": 6962,
+          "stride": 221
+        },
+        "life": {
+          "count_offset": 5,
+          "fields": {
+            "item": 1,
+            "quantity": 5,
+            "slot": 0
+          },
+          "fixed_count": null,
+          "header": 7,
+          "opcode": 4304,
+          "stride": 224
+        },
+        "portrait": {
+          "count_offset": null,
+          "fields": {
+            "owner": 2935
+          },
+          "fixed_count": 1,
+          "header": 0,
+          "opcode": 3408,
+          "stride": 7924
+        },
+        "remote": {
+          "count_offset": 7,
+          "fields": {
+            "container": 47,
+            "item": 42,
+            "owner": 18,
+            "quantity": 58,
+            "slot": 50,
+            "stone1": 26,
+            "stone2": 30
+          },
+          "fixed_count": null,
+          "header": 10,
+          "opcode": 3192,
+          "stride": 70
+        },
+        "roster": {
+          "count_offset": 5,
+          "fields": {
+            "metadata": 0,
+            "owner": 2
+          },
+          "fixed_count": null,
+          "header": 7,
+          "opcode": 4257,
+          "stride": 10
+        },
+        "stats": {
+          "count_offset": 9,
+          "fields": {
+            "aap": 4,
+            "ap": 9,
+            "dp": 0,
+            "owner": 13
+          },
+          "fixed_count": null,
+          "header": 11,
+          "opcode": 3933,
+          "stride": 21
+        }
+      }
+    },
+    "profile_active": true,
+    "specs": {
+      "INVENTORY_TRANSFER": [
+        {
+          "confidence": "calibrated-high",
+          "context_offset": 17,
+          "event": "INVENTORY_TRANSFER",
+          "item_id_offset": 27,
+          "item_instance_offset": 62,
+          "length": 250,
+          "observed_at": "2026-11-26T13:20:08Z",
+          "opcode": "0x1812",
+          "quantity_offset": 31,
+          "repeat_stride": 223,
+          "score": 0.9,
+          "source": "calibrate storage-to-inventory item_id=15156 qty=1"
+        }
+      ],
+      "LOOT_PREVIEW": [
+        {
+          "confidence": "calibrated-medium",
+          "event": "LOOT_PREVIEW",
+          "item_id_offset": 934,
+          "item_instance_offset": 969,
+          "length": 2297,
+          "observed_at": "2026-11-26T13:21:10Z",
+          "opcode": "0x12D9",
+          "quantity_offset": 938,
+          "score": 0.9,
+          "source": "calibrate loot-preview item_id=7003"
+        }
+      ],
+      "SOURCE_CONTAINER_DECREMENT": [
+        {
+          "confidence": "calibrated-high",
+          "context_offset": 16,
+          "event": "SOURCE_CONTAINER_DECREMENT",
+          "length": 36,
+          "observed_at": "2026-11-26T13:20:08Z",
+          "opcode": "0x0E50",
+          "quantity_removed_offset": 20,
+          "score": 0.9,
+          "source": "calibrate storage-to-inventory item_id=15156 qty=1",
+          "source_instance_offset": 5
+        }
+      ],
+      "SOURCE_ITEM_REFERENCE": [
+        {
+          "confidence": "calibrated-medium",
+          "event": "SOURCE_ITEM_REFERENCE",
+          "item_id_offset": 17,
+          "length": 21,
+          "observed_at": "2026-11-26T13:20:05Z",
+          "opcode": "0x1B8D",
+          "score": 0.82,
+          "source": "calibrate inventory-to-storage item_id=15156 qty=1"
+        }
+      ],
+      "SOURCE_STACK_DECREMENT": [
+        {
+          "confidence": "calibrated-high",
+          "event": "SOURCE_STACK_DECREMENT",
+          "length": 51,
+          "observed_at": "2026-11-26T13:20:07Z",
+          "opcode": "0x126A",
+          "quantity_removed_offset": 29,
+          "repeat_stride": 24,
+          "score": 0.9,
+          "source": "calibrate inventory-to-storage item_id=15156 qty=1",
+          "source_instance_offset": 37
+        }
+      ],
+      "STORAGE_ITEM_DELTA": [
+        {
+          "confidence": "calibrated-high",
+          "context_offset": 17,
+          "destination_instance_offset": 75,
+          "event": "STORAGE_ITEM_DELTA",
+          "item_id_offset": 40,
+          "length": 265,
+          "observed_at": "2026-11-26T13:20:05Z",
+          "opcode": "0x125A",
+          "quantity_added_offset": 44,
+          "record_count_offset": 15,
+          "repeat_stride": 225,
+          "score": 1.0,
+          "source": "calibrate inventory-to-storage item_id=15156 qty=1"
+        }
+      ]
+    },
+    "updated_at": "2026-11-26T13:21:13Z",
+    "version": 1,
+    "xp": {
+      "current_offset": 16,
+      "encoding": "level-u8-xp-u64le-solo-v1",
+      "flag": 0,
+      "level_offset": 50,
+      "message_length": 66,
+      "opcode": "0x1112",
+      "required_offset": 33
+    }
+  },
+  "schema_version": 1
+}
