@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "minimum_toolkit_version": "1.1.1",
-    "patch_label": "2026-11-26",
+    "minimum_toolkit_version": "1.1.4",
+    "patch_label": "2026-12-03",
     "profile_schema_version": 1,
-    "profile_sha256": "30964e909fdcd6853cec33c9d4a5ca8fae28d0f9f20471351d48c8b014270ec2",
+    "profile_sha256": "ecd9b9722ac91583353b836e1e1471493aa49d551aaa6503b7e69fb52b7d78fe",
     "region": "na-eu",
-    "revision": "na-eu-2026-11-26-r1",
+    "revision": "na-eu-2026-12-03-r1",
     "verification": [
       "character-load-hydration",
       "item-receipts",
@@ -13,17 +13,17 @@
       "manual-storage",
       "worker-storage"
     ],
-    "verified_at": "2026-11-26T13:34:17Z"
+    "verified_at": "2026-12-03T13:25:57Z"
   },
   "profile": {
     "agris": {
       "encoding": "uint32_le",
       "flag": 0,
-      "maximum_offset": 27,
-      "message_length": 43,
-      "observed_date": "2026-11-26",
-      "opcode": "0x1694",
-      "remaining_offset": 19
+      "maximum_offset": 14,
+      "message_length": 36,
+      "observed_date": "2026-12-03",
+      "opcode": "0x1BBD",
+      "remaining_offset": 10
     },
     "calibration_item_id": 7003,
     "characters": {
@@ -36,71 +36,71 @@
             "quantity": 4
           },
           "fixed_count": 46,
-          "header": 14,
-          "opcode": 6962,
+          "header": 15,
+          "opcode": 7017,
           "stride": 221
         },
         "life": {
           "count_offset": 5,
           "fields": {
-            "item": 1,
-            "quantity": 5,
+            "item": 4,
+            "quantity": 8,
             "slot": 0
           },
           "fixed_count": null,
-          "header": 7,
-          "opcode": 4304,
-          "stride": 224
+          "header": 8,
+          "opcode": 4260,
+          "stride": 225
         },
         "portrait": {
           "count_offset": null,
           "fields": {
-            "owner": 2935
+            "owner": 3044
           },
           "fixed_count": 1,
           "header": 0,
-          "opcode": 3408,
-          "stride": 7924
+          "opcode": 5295,
+          "stride": 7916
         },
         "remote": {
-          "count_offset": 7,
+          "count_offset": 6,
           "fields": {
-            "container": 47,
-            "item": 42,
-            "owner": 18,
-            "quantity": 58,
-            "slot": 50,
-            "stone1": 26,
-            "stone2": 30
+            "container": 34,
+            "item": 36,
+            "owner": 53,
+            "quantity": 8,
+            "slot": 45,
+            "stone1": 16,
+            "stone2": 20
           },
           "fixed_count": null,
-          "header": 10,
-          "opcode": 3192,
-          "stride": 70
+          "header": 11,
+          "opcode": 7235,
+          "stride": 69
         },
         "roster": {
           "count_offset": 5,
           "fields": {
-            "metadata": 0,
+            "metadata": 13,
             "owner": 2
           },
           "fixed_count": null,
-          "header": 7,
-          "opcode": 4257,
-          "stride": 10
+          "header": 10,
+          "opcode": 4325,
+          "stride": 15
         },
         "stats": {
           "count_offset": 9,
           "fields": {
-            "aap": 4,
-            "ap": 9,
-            "dp": 0,
-            "owner": 13
+            "aap": 6,
+            "ap": 0,
+            "dp": 12,
+            "owner": 16
           },
           "fixed_count": null,
           "header": 11,
-          "opcode": 3933,
-          "stride": 21
+          "opcode": 3504,
+          "stride": 26
         }
       }
     },
@@ -109,15 +109,15 @@
       "INVENTORY_TRANSFER": [
         {
           "confidence": "calibrated-high",
-          "context_offset": 17,
+          "context_offset": 13,
           "event": "INVENTORY_TRANSFER",
-          "item_id_offset": 27,
-          "item_instance_offset": 62,
-          "length": 250,
-          "observed_at": "2026-11-26T13:20:08Z",
-          "opcode": "0x1812",
-          "quantity_offset": 31,
-          "repeat_stride": 223,
+          "item_id_offset": 33,
+          "item_instance_offset": 68,
+          "length": 254,
+          "observed_at": "2026-12-03T13:12:44Z",
+          "opcode": "0x1A43",
+          "quantity_offset": 37,
+          "repeat_stride": 227,
           "score": 0.9,
           "source": "calibrate storage-to-inventory item_id=15156 qty=1"
         }
@@ -126,12 +126,12 @@
         {
           "confidence": "calibrated-medium",
           "event": "LOOT_PREVIEW",
-          "item_id_offset": 934,
-          "item_instance_offset": 969,
-          "length": 2297,
-          "observed_at": "2026-11-26T13:21:10Z",
-          "opcode": "0x12D9",
-          "quantity_offset": 938,
+          "item_id_offset": 16,
+          "item_instance_offset": 51,
+          "length": 686,
+          "observed_at": "2026-12-03T13:13:38Z",
+          "opcode": "0x0BD6",
+          "quantity_offset": 20,
           "score": 0.9,
           "source": "calibrate loot-preview item_id=7003"
         }
@@ -139,25 +139,25 @@
       "SOURCE_CONTAINER_DECREMENT": [
         {
           "confidence": "calibrated-high",
-          "context_offset": 16,
+          "context_offset": 8,
           "event": "SOURCE_CONTAINER_DECREMENT",
-          "length": 36,
-          "observed_at": "2026-11-26T13:20:08Z",
-          "opcode": "0x0E50",
-          "quantity_removed_offset": 20,
+          "length": 40,
+          "observed_at": "2026-12-03T13:12:44Z",
+          "opcode": "0x0E75",
+          "quantity_removed_offset": 32,
           "score": 0.9,
           "source": "calibrate storage-to-inventory item_id=15156 qty=1",
-          "source_instance_offset": 5
+          "source_instance_offset": 12
         }
       ],
       "SOURCE_ITEM_REFERENCE": [
         {
           "confidence": "calibrated-medium",
           "event": "SOURCE_ITEM_REFERENCE",
-          "item_id_offset": 17,
-          "length": 21,
-          "observed_at": "2026-11-26T13:20:05Z",
-          "opcode": "0x1B8D",
+          "item_id_offset": 14,
+          "length": 31,
+          "observed_at": "2026-12-03T13:12:40Z",
+          "opcode": "0x1A70",
           "score": 0.82,
           "source": "calibrate inventory-to-storage item_id=15156 qty=1"
         }
@@ -166,44 +166,44 @@
         {
           "confidence": "calibrated-high",
           "event": "SOURCE_STACK_DECREMENT",
-          "length": 51,
-          "observed_at": "2026-11-26T13:20:07Z",
-          "opcode": "0x126A",
-          "quantity_removed_offset": 29,
-          "repeat_stride": 24,
+          "length": 50,
+          "observed_at": "2026-12-03T13:12:42Z",
+          "opcode": "0x1CC6",
+          "quantity_removed_offset": 28,
+          "repeat_stride": 27,
           "score": 0.9,
           "source": "calibrate inventory-to-storage item_id=15156 qty=1",
-          "source_instance_offset": 37
+          "source_instance_offset": 41
         }
       ],
       "STORAGE_ITEM_DELTA": [
         {
           "confidence": "calibrated-high",
-          "context_offset": 17,
-          "destination_instance_offset": 75,
+          "context_offset": 28,
+          "destination_instance_offset": 78,
           "event": "STORAGE_ITEM_DELTA",
-          "item_id_offset": 40,
-          "length": 265,
-          "observed_at": "2026-11-26T13:20:05Z",
-          "opcode": "0x125A",
-          "quantity_added_offset": 44,
-          "record_count_offset": 15,
-          "repeat_stride": 225,
+          "item_id_offset": 43,
+          "length": 267,
+          "observed_at": "2026-12-03T13:12:40Z",
+          "opcode": "0x1415",
+          "quantity_added_offset": 47,
+          "record_count_offset": 37,
+          "repeat_stride": 227,
           "score": 1.0,
           "source": "calibrate inventory-to-storage item_id=15156 qty=1"
         }
       ]
     },
-    "updated_at": "2026-11-26T13:21:13Z",
+    "updated_at": "2026-12-03T13:13:42Z",
     "version": 1,
     "xp": {
-      "current_offset": 16,
+      "current_offset": 35,
       "encoding": "level-u8-xp-u64le-solo-v1",
       "flag": 0,
-      "level_offset": 50,
-      "message_length": 66,
-      "opcode": "0x1112",
-      "required_offset": 33
+      "level_offset": 56,
+      "message_length": 68,
+      "opcode": "0x197A",
+      "required_offset": 22
     }
   },
   "schema_version": 1
